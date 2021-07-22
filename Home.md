@@ -1,7 +1,6 @@
 Welcome to the Jenkins_devops wiki!
-1. open LINK: https://ubuntu.com/download/server
-2. click on Manual Server Installation
-3. Download Ubuntu LTS
-
-Download Virtual Box from here:
+1. Download **Oracle Virtual Box** from here and install
  https://www.virtualbox.org/wiki/Downloads
+2. Download **Ubuntu LTS Server** ISO file https://ubuntu.com/download/server
+
+
